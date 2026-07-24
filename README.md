@@ -30,11 +30,13 @@
  	user = 'Nilvi Shah'
 		current_work = 'Writing code'
 		hobbies = [
-				'Painting',
-				'Watching Kdrama',
-				'Reading Novels'
-				'Being up all Night chasing that ONE BUG...'
-			]
+		    "Painting",
+		    "Arcade games",
+		    "Card & board games (way too competitive 😅)",
+		    "Watching K-dramas",
+		    "Reading novels",
+		    "Late-night debugging sessions"
+		]
 	
 	def getState():
 		return Florida_USA()
