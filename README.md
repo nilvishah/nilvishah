@@ -36,8 +36,8 @@
 		    "Late-night debugging sessions"
 		]
 	
-	def getState():
-		return Florida_USA()
+	def getLocation():
+        return JerseyCity_USA()
 	
 	def Ambitions():
 		MasterAI()
